@@ -23,6 +23,25 @@ inline const Preset kPresets[] = {
        c.syntheticDepth = 0.5f;
        c.neural = NeuralSettings{};   // every add-on knob at its own default
      }},
+    {"Vivid",
+     "Stronger and glossier. Try it with 2x strength.",
+     "The add-on's Cinematic style, with surface detail raised to 1.25. This is "
+     "the punchier, shinier look other DLSS 5 tools ship by default. Expect more "
+     "contrast and sheen, and more visible mistakes on faces and text.",
+     [](Config& c) {
+       c.neuralPass = "reshade";
+       c.dlssPreset = "cnn-f";
+       c.flowGridSize = 4;
+       c.syntheticDepth = 0.5f;
+       c.neural = NeuralSettings{};
+       // The add-on lists its styles as Default, Natural, Cinematic, in that
+       // order; the names are read from its binary, so 2 is Cinematic.
+       c.neural.style = 2;
+       // Structure is what NVIDIA says drives reflections, ambient occlusion and
+       // skin detail. The add-on's own default is unknown, so this is a chosen
+       // value, one step above the 1.00 the slider treats as neutral.
+       c.neural.localStructure = 1.25f;
+     }},
     {"Softer",
      "Half strength. Use if the picture looks over-processed.",
      "The same pipeline with the neural result mixed in at 60%. Cheaper on the "

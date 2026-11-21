@@ -380,6 +380,11 @@ const TranslationPair kArabicTable[] = {
      "colour rather than rendered by the game.",
      "شدة عصبية كاملة مع إعداد العرض CNN F الذي يقيّد السجل الزمني بقوة — الخيار "
      "الصحيح عندما تُقدّر متجهات الحركة من اللون بدل أن ترسمها اللعبة."},
+    {"Vivid", "حيوي"},
+    {"Stronger and glossier. Try it with 2x strength.",
+     "أقوى وأكثر لمعانًا. جرّبه مع قوة 2x."},
+    {"The add-on's Cinematic style, with surface detail raised to 1.25. This is the punchier, shinier look other DLSS 5 tools ship by default. Expect more contrast and sheen, and more visible mistakes on faces and text.",
+     "نمط Cinematic من الإضافة، مع رفع تفاصيل الأسطح إلى 1.25. هذا هو المظهر الأقوى والأكثر لمعانًا الذي تعتمده أدوات DLSS 5 الأخرى افتراضيًا. توقّع تباينًا ولمعانًا أكثر، وأخطاءً أوضح على الوجوه والنصوص."},
     {"Softer",
      "أنعم"},
     {"Half strength. Use if the picture looks over-processed.",

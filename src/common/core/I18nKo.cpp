@@ -403,6 +403,11 @@ const TranslationPair kKoreanTable[] = {
      "colour rather than rendered by the game.",
      "CNN F 렌더 프리셋으로 뉴럴 강도를 최대로. 시간 방향 기록을 강하게 제한하므로, 모션 벡터를 게임이 그리는 대신 색에서 추정할 때 "
      "알맞습니다."},
+    {"Vivid", "비비드"},
+    {"Stronger and glossier. Try it with 2x strength.",
+     "더 강하고 더 윤기 있게. 2x 강도와 함께 써 보세요."},
+    {"The add-on's Cinematic style, with surface detail raised to 1.25. This is the punchier, shinier look other DLSS 5 tools ship by default. Expect more contrast and sheen, and more visible mistakes on faces and text.",
+     "애드온의 Cinematic 스타일에 표면 디테일을 1.25로 올립니다. 다른 DLSS 5 도구들이 기본으로 쓰는 더 강렬하고 윤기 있는 모습입니다. 대비와 광택이 늘고, 얼굴과 글자의 오류도 더 잘 보입니다."},
     {"Softer",
      "부드럽게"},
     {"Half strength. Use if the picture looks over-processed.",

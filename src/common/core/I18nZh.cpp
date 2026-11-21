@@ -392,6 +392,11 @@ const TranslationPair kChineseTable[] = {
      "history hard -- the right choice when motion vectors are estimated from "
      "colour rather than rendered by the game.",
      "使用 CNN F 渲染预设的完整神经强度，它会强力限制时间历史——当运动向量是根据颜色估算而非由游戏渲染时，这是正确的选择。"},
+    {"Vivid", "鲜明"},
+    {"Stronger and glossier. Try it with 2x strength.",
+     "更强烈、更有光泽。建议搭配 2x 强度。"},
+    {"The add-on's Cinematic style, with surface detail raised to 1.25. This is the punchier, shinier look other DLSS 5 tools ship by default. Expect more contrast and sheen, and more visible mistakes on faces and text.",
+     "使用插件的 Cinematic 风格，并将表面细节提高到 1.25。这是其他 DLSS 5 工具默认采用的更浓烈、更有光泽的效果。对比度和光泽会更强，面部和文字上的错误也会更明显。"},
     {"Softer",
      "柔和"},
     {"Half strength. Use if the picture looks over-processed.",

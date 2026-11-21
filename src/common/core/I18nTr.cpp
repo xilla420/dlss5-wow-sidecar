@@ -443,6 +443,11 @@ const TranslationPair kTurkishTable[] = {
      "CNN F işleme ön ayarıyla tam nöral yoğunluk; zamansal geçmişi sıkı biçimde "
      "sınırlar — hareket vektörleri oyun tarafından çizilmek yerine renkten "
      "tahmin edildiğinde doğru seçimdir."},
+    {"Vivid", "Canlı"},
+    {"Stronger and glossier. Try it with 2x strength.",
+     "Daha güçlü ve daha parlak. 2x güçle deneyin."},
+    {"The add-on's Cinematic style, with surface detail raised to 1.25. This is the punchier, shinier look other DLSS 5 tools ship by default. Expect more contrast and sheen, and more visible mistakes on faces and text.",
+     "Eklentinin Cinematic stili, yüzey ayrıntısı 1.25'e yükseltilmiş. Diğer DLSS 5 araçlarının varsayılan olarak sunduğu daha canlı, daha parlak görünüm budur. Daha fazla kontrast ve parlaklık, yüzlerde ve metinde daha belirgin hatalar bekleyin."},
     {"Softer",
      "Daha yumuşak"},
     {"Half strength. Use if the picture looks over-processed.",

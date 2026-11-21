@@ -407,6 +407,11 @@ const TranslationPair kJapaneseTable[] = {
      "colour rather than rendered by the game.",
      "CNN F レンダー "
      "プリセットでニューラル強度を最大に。時間方向の履歴を強く制限するので、モーションベクトルをゲームが描くのではなく色から推定する場合に適しています。"},
+    {"Vivid", "ビビッド"},
+    {"Stronger and glossier. Try it with 2x strength.",
+     "より強く、よりつややかに。強さ 2x と組み合わせてお試しください。"},
+    {"The add-on's Cinematic style, with surface detail raised to 1.25. This is the punchier, shinier look other DLSS 5 tools ship by default. Expect more contrast and sheen, and more visible mistakes on faces and text.",
+     "アドオンの Cinematic スタイルを使い、表面ディテールを 1.25 に上げます。ほかの DLSS 5 ツールが標準で採用している、より鮮烈でつややかな見た目です。コントラストと光沢が増す一方、顔や文字の破綻も目立ちやすくなります。"},
     {"Softer",
      "控えめ"},
     {"Half strength. Use if the picture looks over-processed.",

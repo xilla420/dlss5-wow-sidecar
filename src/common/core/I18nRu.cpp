@@ -400,6 +400,11 @@ const TranslationPair kRussianTable[] = {
      "Полная интенсивность нейросети с пресетом рендеринга CNN F, который "
      "жёстко ограничивает временную историю, — верный выбор, когда векторы "
      "движения оцениваются по цвету, а не выдаются игрой."},
+    {"Vivid", "Яркий"},
+    {"Stronger and glossier. Try it with 2x strength.",
+     "Сильнее и глянцевее. Попробуйте вместе с силой 2x."},
+    {"The add-on's Cinematic style, with surface detail raised to 1.25. This is the punchier, shinier look other DLSS 5 tools ship by default. Expect more contrast and sheen, and more visible mistakes on faces and text.",
+     "Стиль Cinematic из дополнения, детализация поверхностей поднята до 1.25. Это более сочный и блестящий вид, который другие инструменты DLSS 5 включают по умолчанию. Ждите больше контраста и блеска, а также более заметных ошибок на лицах и тексте."},
     {"Softer", "Мягче"},
     {"Half strength. Use if the picture looks over-processed.",
      "Половина силы. Если картинка выглядит переобработанной."},

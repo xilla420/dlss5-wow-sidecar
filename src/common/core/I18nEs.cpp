@@ -452,6 +452,11 @@ const TranslationPair kSpanishTable[] = {
      "limita con fuerza el historial temporal: la elección correcta cuando los "
      "vectores de movimiento se estiman a partir del color en vez de venir del "
      "juego."},
+    {"Vivid", "Vívido"},
+    {"Stronger and glossier. Try it with 2x strength.",
+     "Más intenso y brillante. Pruébalo con fuerza 2x."},
+    {"The add-on's Cinematic style, with surface detail raised to 1.25. This is the punchier, shinier look other DLSS 5 tools ship by default. Expect more contrast and sheen, and more visible mistakes on faces and text.",
+     "El estilo Cinematic del complemento, con el detalle de superficie subido a 1.25. Es el aspecto más llamativo y brillante que otras herramientas de DLSS 5 traen por defecto. Espera más contraste y brillo, y errores más visibles en caras y texto."},
     {"Softer",
      "Más suave"},
     {"Half strength. Use if the picture looks over-processed.",

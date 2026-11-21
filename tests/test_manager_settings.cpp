@@ -1,4 +1,7 @@
 #include <catch2/catch_test_macros.hpp>
+#include <algorithm>
+#include <iterator>
+#include <string_view>
 #include "core/Config.h"
 #include "manager/Presets.h"
 
@@ -81,6 +84,22 @@ TEST_CASE("preset matching accounts for every owned neural value", "[unit]") {
   custom([](auto& n) { n.localStructure = 1.0f; });
   custom([](auto& n) { n.localTone = 1.0f; });
   custom([](auto& n) { n.skinStructure = 1.0f; });
+}
+
+TEST_CASE("Vivid asks the add-on for Cinematic and more surface detail", "[unit]") {
+  const auto vivid = std::find_if(std::begin(kPresets), std::end(kPresets),
+                                  [](const Preset& p) { return std::string_view(p.name) == "Vivid"; });
+  REQUIRE(vivid != std::end(kPresets));
+  Config config;
+  vivid->apply(config);
+  CHECK(config.neuralPass == "reshade");
+  CHECK(config.neural.style == 2);
+  CHECK(config.neural.localStructure == 1.25f);
+  // Everything else stays at the add-on's own default, as in Recommended.
+  CHECK(config.neural.intensity == 1.0f);
+  CHECK(config.neural.localTone < 0.0f);
+  CHECK(config.neural.skinStructure < 0.0f);
+  CHECK(MatchingPreset(config) != 0);
 }
 
 TEST_CASE("the game client and both folders survive a round trip", "[unit]") {

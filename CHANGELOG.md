@@ -31,6 +31,11 @@ is what the reader is looking for.
 
 ## Unreleased
 
+- **A Vivid look on the Tuning page.** It uses the DLSS 5 add-on's Cinematic style
+  and raises surface detail, for the punchier, shinier picture other DLSS 5 tools
+  show by default. Pair it with 2× strength to go further. Faces and text show the
+  model's mistakes more readily, so Recommended stays the default.
+
 ## 0.7.0
 
 WoW: Forever is supported. The overlay runs over it the same way it runs over

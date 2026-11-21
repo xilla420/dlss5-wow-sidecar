@@ -448,6 +448,11 @@ const TranslationPair kFrenchTable[] = {
      "Intensité neuronale maximale avec le préréglage de rendu CNN F, qui limite "
      "fortement l’historique temporel — le bon choix quand les vecteurs de "
      "mouvement sont estimés à partir de la couleur plutôt que rendus par le jeu."},
+    {"Vivid", "Éclatant"},
+    {"Stronger and glossier. Try it with 2x strength.",
+     "Plus marqué et plus brillant. À essayer avec la force 2x."},
+    {"The add-on's Cinematic style, with surface detail raised to 1.25. This is the punchier, shinier look other DLSS 5 tools ship by default. Expect more contrast and sheen, and more visible mistakes on faces and text.",
+     "Le style Cinematic de l'add-on, avec le détail des surfaces monté à 1.25. C'est le rendu plus percutant et plus brillant que d'autres outils DLSS 5 proposent par défaut. Attendez-vous à plus de contraste et de reflets, et à des erreurs plus visibles sur les visages et le texte."},
     {"Softer",
      "Plus doux"},
     {"Half strength. Use if the picture looks over-processed.",
